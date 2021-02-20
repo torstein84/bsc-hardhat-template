@@ -1,1 +1,1 @@
-module.exports = ["Ming", "MING", 18, 3];
+module.exports = [];
